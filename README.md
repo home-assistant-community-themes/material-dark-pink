@@ -1,6 +1,6 @@
 # Material Dark Pink Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/material-dark-pink.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/material-dark-pink)
+[![Lint](https://github.com/home-assistant-community-themes/material-dark-pink/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/material-dark-pink/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/integration)
 
 > The Material Dark Pink Theme by GreenTurtwig
